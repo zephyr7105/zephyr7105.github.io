@@ -1,0 +1,815 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5858资源站_聚合资源导航与素材下载_站长工具与网盘资源</title>
+<meta name="description" content="5858资源站是面向站长与创作者的综合资源导航平台，汇集素材下载、网盘资源、站长工具与设计灵感，界面清爽、分类清晰，助你高效找到所需资源。">
+<meta name="keywords" content="5858资源站,资源导航,素材下载,网盘资源,站长工具">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.5858zy.example.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="5858资源站_聚合资源导航与素材下载_站长工具与网盘资源">
+<meta property="og:description" content="5858资源站汇集素材下载、网盘资源、站长工具与设计灵感，分类清晰，助你高效找到所需资源。">
+<meta property="og:url" content="https://www.5858zy.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "5858资源站",
+  "url": "https://www.5858zy.example.com/",
+  "description": "5858资源站是面向站长与创作者的综合资源导航平台，汇集素材下载、网盘资源、站长工具与设计灵感。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.5858zy.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-deep:#0f4bb3;
+  --brand-soft:#e6f0ff;
+  --accent:#ff7a45;
+  --ink:#16233a;
+  --ink-2:#41536f;
+  --line:#dbe4f0;
+  --bg:#f6f9fe;
+  --card:#ffffff;
+  --ok:#1f9d63;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(22,35,58,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+.wrap{width:92%;max-width:1180px;margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;border-radius:0 0 8px 0;z-index:100}
+.skip:focus{left:0}
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav-bar{display:flex;align-items:center;gap:18px;padding:12px 0}
+.logo{font-size:1.32rem;font-weight:800;letter-spacing:.5px;color:var(--brand);display:flex;align-items:center;gap:8px;white-space:nowrap}
+.logo span.dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block}
+.logo:hover{text-decoration:none;color:var(--brand-deep)}
+nav.main ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{display:block;padding:8px 12px;border-radius:8px;font-size:.94rem;color:var(--ink-2);font-weight:600}
+nav.main a:hover,nav.main a:focus{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav-tools{margin-left:auto;display:flex;align-items:center;gap:10px}
+.search-box{display:flex;align-items:center;border:1px solid var(--line);border-radius:10px;background:#fff;overflow:hidden}
+.search-box input{border:0;outline:0;padding:8px 12px;font-size:.9rem;width:170px;color:var(--ink)}
+.search-box button{border:0;background:var(--brand);color:#fff;padding:9px 14px;cursor:pointer;font-size:.9rem}
+.search-box button:hover{background:var(--brand-deep)}
+.menu-toggle{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px;font-size:1rem;cursor:pointer;color:var(--brand)}
+@media (max-width:900px){
+  .nav-bar{flex-wrap:wrap}
+  .menu-toggle{display:block;margin-left:auto}
+  nav.main{width:100%;order:4}
+  nav.main ul{flex-direction:column;gap:2px;border-top:1px solid var(--line);padding-top:8px;display:none}
+  nav.main.open ul{display:flex}
+  .nav-tools{width:100%;order:5;margin:8px 0 4px}
+  .search-box{flex:1}
+  .search-box input{width:100%}
+}
+.hero{background:linear-gradient(150deg,#0f4bb3 0%,#1f6feb 52%,#3f8cf5 100%);color:#fff;padding:62px 0 54px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:rgba(255,255,255,.08)}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:34px;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:2.1rem;color:#fff;margin-bottom:.4em}
+.hero p.lead{font-size:1.04rem;color:#dfe9ff;margin:0 0 22px}
+.hero .tag-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
+.hero .tag-row span{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);padding:5px 12px;border-radius:999px;font-size:.85rem}
+.hero-btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:11px 22px;border-radius:10px;font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s ease,background .18s ease,box-shadow .18s ease}
+.btn-primary{background:#fff;color:var(--brand-deep)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.18);text-decoration:none;color:var(--brand-deep)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;color:#fff}
+.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.26);border-radius:var(--radius);padding:20px}
+.hero-card h3{color:#fff;font-size:1rem;margin-bottom:12px}
+.hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.hero-card li{display:flex;justify-content:space-between;font-size:.9rem;color:#eaf1ff;border-bottom:1px dashed rgba(255,255,255,.22);padding-bottom:8px}
+.hero-card li:last-child{border-bottom:0;padding-bottom:0}
+.hero-card b{color:#fff}
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr}
+  .hero h1{font-size:1.62rem}
+  .hero{padding:44px 0 40px}
+}
+.section{padding:56px 0}
+.section-head{max-width:740px;margin-bottom:30px}
+.section-head h2{font-size:1.62rem;color:var(--ink)}
+.section-head h2 em{font-style:normal;color:var(--brand)}
+.section-head p{color:var(--ink-2);margin:0}
+.kicker{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.5px;color:var(--brand);background:var(--brand-soft);padding:4px 10px;border-radius:6px;margin-bottom:10px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+@media (max-width:980px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:transform .2s ease,box-shadow .2s ease;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(22,35,58,.13)}
+.card-img{aspect-ratio:16/9;overflow:hidden;background:var(--brand-soft)}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.card:hover .card-img img{transform:scale(1.05)}
+.card-body{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.05rem;margin-bottom:.4em}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin:0 0 14px;flex:1}
+.card-meta{display:flex;align-items:center;gap:10px;font-size:.8rem;color:#6b7c96;flex-wrap:wrap}
+.pill{background:var(--brand-soft);color:var(--brand-deep);padding:3px 9px;border-radius:999px;font-size:.76rem;font-weight:700}
+.card-actions{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.mini-btn{border:1px solid var(--line);background:#fff;border-radius:8px;padding:6px 12px;font-size:.82rem;cursor:pointer;color:var(--ink-2);transition:all .16s ease}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 16px;font-size:.88rem;cursor:pointer;color:var(--ink-2);transition:all .16s ease}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+#searchFeedback{font-size:.9rem;color:var(--brand-deep);margin:0 0 18px;min-height:1.4em}
+.no-result{display:none;padding:34px;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.feature-list{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.feature-list li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:flex;gap:14px;align-items:flex-start}
+.feature-list .num{flex:0 0 auto;width:34px;height:34px;border-radius:9px;background:var(--brand);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.95rem}
+.feature-list h3{font-size:1rem;margin-bottom:.25em}
+.feature-list p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}
+@media (max-width:860px){.split{grid-template-columns:1fr}}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:30px}
+@media (max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;text-align:center}
+.stat b{display:block;font-size:1.55rem;color:var(--brand-deep)}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+details.faq{background:#fff;border:1px solid var(--line);border-radius:12px;padding:0;margin-bottom:12px;overflow:hidden}
+details.faq summary{cursor:pointer;padding:16px 18px;font-weight:700;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;font-size:.98rem}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";color:var(--brand);font-size:1.2rem;font-weight:800}
+details.faq[open] summary::after{content:"−"}
+details.faq[open] summary{background:var(--brand-soft);color:var(--brand-deep)}
+details.faq .faq-body{padding:6px 18px 18px;font-size:.92rem;color:var(--ink-2)}
+.note-bar{background:var(--brand-soft);border:1px solid #c9dcfb;border-radius:var(--radius);padding:18px 20px;color:var(--brand-deep);font-size:.92rem}
+.note-bar strong{color:var(--brand-deep)}
+.comment-list{display:grid;gap:16px;margin-top:20px}
+.comment{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.comment header{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.avatar{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.85rem;flex:0 0 auto}
+.comment .name{font-weight:700;font-size:.92rem}
+.comment time{font-size:.78rem;color:#7a8ba3;margin-left:auto}
+.comment p{margin:0;font-size:.9rem;color:var(--ink-2)}
+footer.site{background:#0e1c33;color:#c8d5e8;padding:48px 0 26px;margin-top:20px}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:14px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px}
+@media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+footer.site a{color:#a9bcd8;font-size:.9rem}
+footer.site a:hover,footer.site a:focus{color:#fff}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.13);margin-top:34px;padding-top:18px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:.82rem;color:#93a7c4}
+#toTop{position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;box-shadow:0 8px 20px rgba(31,111,235,.35);opacity:0;pointer-events:none;transform:translateY(10px);transition:all .25s ease;z-index:60}
+#toTop.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+#toTop:hover{background:var(--brand-deep)}
+.toast{position:fixed;left:50%;bottom:30px;transform:translateX(-50%) translateY(20px);background:#0e1c33;color:#fff;padding:11px 20px;border-radius:10px;font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:80;box-shadow:0 10px 28px rgba(0,0,0,.25)}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.modal-mask{position:fixed;inset:0;background:rgba(14,28,51,.55);display:none;align-items:center;justify-content:center;z-index:90;padding:20px}
+.modal-mask.show{display:flex}
+.modal{background:#fff;border-radius:16px;max-width:440px;width:100%;padding:26px;box-shadow:0 20px 50px rgba(0,0,0,.28)}
+.modal h3{margin-bottom:10px}
+.modal p{font-size:.92rem;color:var(--ink-2)}
+.modal .modal-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:20px;flex-wrap:wrap}
+.focusable:focus{outline:3px solid rgba(255,122,69,.55);outline-offset:2px}
+.back-link{font-size:.86rem;color:var(--brand-deep);font-weight:700}
+.copy-link{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:18px}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="5858资源站首页"><span class="dot" aria-hidden="true"></span>5858资源站</a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#library">资源库</a></li>
+        <li><a href="#nav">导航精选</a></li>
+        <li><a href="#tools">站长工具</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#voice">用户口碑</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <label for="searchInput" class="skip">搜索资源</label>
+        <input id="searchInput" type="search" placeholder="搜索素材、工具、网盘资源" autocomplete="off">
+        <button id="searchBtn" type="button">搜索</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="kicker" style="background:rgba(255,255,255,.18);color:#fff">资源导航 · 持续更新</span>
+        <h1 id="heroTitle">5858资源站，让每一次查找都更接近答案</h1>
+        <p class="lead">聚合素材下载、网盘资源、站长工具与设计灵感，按场景分类、按需求筛选。无论你是搭建站点的站长、赶稿的设计师，还是正在找学习资料的学生，5858资源站都希望把寻找资源的路径缩短一点。</p>
+        <div class="tag-row" aria-label="资源类型标签">
+          <span>#素材下载</span><span>#网盘资源</span><span>#站长工具</span><span>#设计灵感</span><span>#效率清单</span>
+        </div>
+        <div class="hero-btns">
+          <a class="btn btn-primary" href="#library">浏览资源库</a>
+          <a class="btn btn-ghost" href="#guide">了解使用方式</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本周热门资源速览">
+        <h3>本周热门速览</h3>
+        <ul>
+          <li><span>电商详情页模板包</span><b>12.6k 访问</b></li>
+          <li><span>无版权字体合集</span><b>9.8k 访问</b></li>
+          <li><span>站点测速工具清单</span><b>8.4k 访问</b></li>
+          <li><span>学习资料整理指南</span><b>7.1k 访问</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" id="library" aria-labelledby="libraryTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">资源库</span>
+        <h2 id="libraryTitle">按场景分类的 <em>5858资源站</em> 资源集合</h2>
+        <p>资源库覆盖设计素材、办公文档、开发工具与学习资料四大方向。每个条目都标注了适用人群与使用场合，方便你快速判断是否匹配当前需求。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="资源类型筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="素材" type="button">设计素材</button>
+        <button class="chip" data-filter="工具" type="button">站长工具</button>
+        <button class="chip" data-filter="资料" type="button">学习资料</button>
+        <button class="chip" data-filter="模板" type="button">页面模板</button>
+      </div>
+      <p id="searchFeedback" role="status" aria-live="polite"></p>
+
+      <div class="grid-3" id="resourceGrid">
+        <article class="card" data-cat="素材">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=800&q=70" alt="5858资源站设计素材区的配色卡片与版式参考图" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <h3>配色方案与版式参考集</h3>
+            <p>整理了适合中文站点的配色组合与栅格版式，包含十六套可直接套用的卡片布局，适合快速搭建视觉框架。</p>
+            <div class="card-meta"><span class="pill">设计素材</span><span>更新于 2026-11</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="128" aria-pressed="false">♡ 喜欢 <span class="num">128</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="工具">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=800&q=70" alt="5858资源站站长工具区展示的代码与站点分析界面" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <h3>站点体检与性能诊断清单</h3>
+            <p>从首字节时间到图片压缩策略，按顺序检查站点性能瓶颈。清单附带每项指标的建议阈值，便于对照排查。</p>
+            <div class="card-meta"><span class="pill">站长工具</span><span>更新于 2026-10</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="96" aria-pressed="false">♡ 喜欢 <span class="num">96</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="资料">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="5858资源站学习资料区展示的阅读笔记与整理思路" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <h3>知识整理与笔记方法集</h3>
+            <p>把零散资料变成可检索的知识库：三层目录结构、标签命名规则与定期回顾节奏，一篇讲清可落地的整理流程。</p>
+            <div class="card-meta"><span class="pill">学习资料</span><span>更新于 2026-11</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="154" aria-pressed="false">♡ 喜欢 <span class="num">154</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="模板">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=70" alt="5858资源站页面模板区展示的响应式网页布局示例" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <h3>响应式页面骨架模板</h3>
+            <p>包含导航、卡片网格、FAQ 折叠与页脚四个基础区块，语义化标签齐备，适合作为品牌站点的起点。</p>
+            <div class="card-meta"><span class="pill">页面模板</span><span>更新于 2026-09</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="211" aria-pressed="false">♡ 喜欢 <span class="num">211</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="素材">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=800&q=70" alt="5858资源站字体与图标素材展示的正版授权说明" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <h3>可商用字体与图标索引</h3>
+            <p>汇总常见开源字体的授权范围与适用场景，并给出图标命名规范建议，帮助团队减少版权风险。</p>
+            <div class="card-meta"><span class="pill">设计素材</span><span>更新于 2026-10</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="173" aria-pressed="false">♡ 喜欢 <span class="num">173</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="工具">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=70" alt="5858资源站网盘资源收录流程中的数据整理界面" loading="lazy" width="800" height="450"></div>
+          <div class="card-body">
+            <h3>网盘资源收录与校验流程</h3>
+            <p>一份关于资源收录的自查流程：命名标准化、有效期检查与失效回收机制，让资源库长期保持可用。</p>
+            <div class="card-meta"><span class="pill">站长工具</span><span>更新于 2026-11</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="88" aria-pressed="false">♡ 喜欢 <span class="num">88</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="no-result" id="noResult">没有找到匹配的资源，试试更换关键词或切换分类。</div>
+    </div>
+  </section>
+
+  <section class="section" id="nav" aria-labelledby="navTitle" style="background:linear-gradient(180deg,#eef4fd,#f6f9fe)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">导航精选</span>
+        <h2 id="navTitle">5858资源站 精选导航：把常用入口放在手边</h2>
+        <p>导航精选不是简单罗列链接，而是按“找什么—为什么找—什么时候用”整理。以下四类入口覆盖了日常高频场景。</p>
+      </div>
+      <div class="split">
+        <div>
+          <ul class="feature-list">
+            <li>
+              <span class="num">1</span>
+              <div><h3>设计素材入口</h3><p>面向电商、活动页与自媒体封面场景，提供配色、版式和切图建议，适合在项目启动阶段快速确定视觉方向。</p></div>
+            </li>
+            <li>
+              <span class="num">2</span>
+              <div><h3>站长工具入口</h3><p>收录站点性能、结构化数据与移动适配的检查思路，帮助站长在发布前完成一轮自查，减少上线后的返工。</p></div>
+            </li>
+            <li>
+              <span class="num">3</span>
+              <div><h3>学习资料入口</h3><p>以主题文件夹和标签体系组织资料，强调检索效率，适合备考、技能进阶和长期知识沉淀。</p></div>
+            </li>
+            <li>
+              <span class="num">4</span>
+              <div><h3>网盘资源入口</h3><p>关注资源有效期与命名规范，配合定期校验流程，降低“点开已失效”的挫败感。</p></div>
+            </li>
+          </ul>
+          <div class="copy-link">
+            <button class="mini-btn focusable" id="copyLinkBtn" type="button">复制本页链接</button>
+            <button class="mini-btn focusable" id="shareBtn" type="button">分享给同事</button>
+          </div>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=70" alt="5858资源站导航精选页面的桌面端使用场景" loading="lazy" width="900" height="600">
+        </div>
+      </div>
+      <div class="stats" aria-label="资源站数据概览">
+        <div class="stat"><b>4,200+</b><span>收录资源条目</span></div>
+        <div class="stat"><b>18</b><span>主题分类</span></div>
+        <div class="stat"><b>96%</b><span>资源可用率</span></div>
+        <div class="stat"><b>每周</b><span>更新节奏</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="tools" aria-labelledby="toolsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">站长工具</span>
+        <h2 id="toolsTitle">用 5858资源站 的工具清单做一次站点体检</h2>
+        <p>很多站点问题并非出在内容，而是加载、结构与适配。下面把检查拆成可执行的小步骤，按顺序做即可。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-body">
+            <h3>第一步：确认页面结构语义</h3>
+            <p>检查每页是否只有一个 H1，H2 与 H3 是否按层级递进；导航与页脚是否使用语义标签。结构清晰对搜索引擎与读屏工具都更友好，也便于后期维护。</p>
+            <div class="card-meta"><span class="pill">自查项</span><span>耗时约 10 分钟</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>第二步：压缩图片与延迟加载</h3>
+            <p>首屏之外的图片使用懒加载，并为图片补全宽高属性以减少布局偏移。适当降低图片质量往往能在肉眼几乎无差别的情况下显著减小体积。</p>
+            <div class="card-meta"><span class="pill">性能项</span><span>耗时约 20 分钟</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>第三步：验证移动端可读性</h3>
+            <p>把浏览器宽度调到 375 像素左右，确认文字不溢出、按钮可点击、导航可折叠。移动端优先不只是缩放，更是内容优先级的重新安排。</p>
+            <div class="card-meta"><span class="pill">适配项</span><span>耗时约 15 分钟</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>第四步：补充结构化数据</h3>
+            <p>为品牌站点添加网站与组织类型的 JSON-LD，明确名称、网址与描述。结构化数据不会直接提升排名，但有助于搜索引擎更准确地理解页面。</p>
+            <div class="card-meta"><span class="pill">SEO 项</span><span>耗时约 10 分钟</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="note-bar" style="margin-top:26px">
+        <strong>小提示：</strong>体检不必一次做完。把上述四步拆到不同日期执行，每次只聚焦一个问题，反而更容易坚持，也更便于对比改动前后的变化。
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guide" aria-labelledby="guideTitle" style="background:linear-gradient(180deg,#f6f9fe,#eef4fd)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">使用指南</span>
+        <h2 id="guideTitle">在 5858资源站 高效检索的三个习惯</h2>
+        <p>资源越多，检索能力越重要。以下习惯来自长期使用者的经验总结，简单但有效。</p>
+      </div>
+      <div class="grid-3">
+        <div class="card"><div class="card-body">
+          <h3>先定分类，再输关键词</h3>
+          <p>先用分类缩小范围，再用关键词定位具体条目。分类筛选与搜索组合使用，比直接输入长句更容易命中目标。</p>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <h3>记录收藏，建立个人清单</h3>
+          <p>遇到暂时用不上的资源，先点收藏。定期回顾收藏夹，把真正有用的内容沉淀为个人资料库，避免重复寻找。</p>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <h3>关注更新日期与适用场景</h3>
+          <p>资源条目附带更新日期与适用人群说明。日期较久的条目建议先核验可用性，再投入实际项目使用。</p>
+        </div></div>
+      </div>
+      <div class="note-bar" style="margin-top:26px">
+        资源的使用应遵守原作者的授权说明。5858资源站鼓励优先选择可商用、授权清晰的素材，并在项目中保留来源记录。
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faqTitle">关于 5858资源站 的常见疑问</h2>
+        <p>点击问题展开答案。若仍有疑问，可通过页脚的联系入口反馈。</p>
+      </div>
+
+      <details class="faq" open>
+        <summary>5858资源站的资源会定期更新吗？</summary>
+        <div class="faq-body">资源库按周更新，重点分类会更频繁。每个条目都会标注最近更新日期，你可以据此判断内容是否仍符合当前需求。</div>
+      </details>
+      <details class="faq">
+        <summary>如何判断资源是否适合商用？</summary>
+        <div class="faq-body">请优先查看资源条目中的授权说明。标注为开源或可商用的素材，仍需遵守原作者的具体条款；未标注授权的素材建议仅作学习参考，不要直接用于商业项目。</div>
+      </details>
+      <details class="faq">
+        <summary>搜索不到想要的资源怎么办？</summary>
+        <div class="faq-body">可以尝试缩短关键词、使用更通用的词，或先切换到对应分类再搜索。也可以提交投稿，说明你需要的资源类型，我们会纳入后续收录计划。</div>
+      </details>
+      <details class="faq">
+        <summary>收藏和喜欢的数据会保存吗？</summary>
+        <div class="faq-body">本页的喜欢与收藏为前端状态演示，刷新后可能重置。正式站点会结合账户体系保存你的偏好，便于跨设备同步。</div>
+      </details>
+      <details class="faq">
+        <summary>网盘资源失效如何处理？</summary>
+        <div class="faq-body">我们设有定期校验流程，但外部链接仍可能变动。遇到失效条目可通过页脚反馈入口提交，我们会在核实后更新或下架。</div>
+      </details>
+
+      <div style="margin-top:26px">
+        <button class="btn btn-primary focusable" id="submitBtn" type="button" style="background:var(--brand);color:#fff">我要投稿资源</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="voice" aria-labelledby="voiceTitle" style="background:linear-gradient(180deg,#eef4fd,#f6f9fe)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">用户口碑</span>
+        <h2 id="voiceTitle">使用者如何评价 5858资源站</h2>
+        <p>以下反馈来自日常使用场景，涵盖设计、运营与个人学习三类人群。</p>
+      </div>
+      <div class="comment-list">
+        <article class="comment">
+          <header><span class="avatar">陈</span><span class="name">陈先生 · 前端开发</span><time datetime="2026-11-28">2026-11-28</time></header>
+          <p>做站点自查时最怕东找西找，这里的性能清单按步骤排好，我照着走一遍就能定位问题，省了不少沟通成本。</p>
+        </article>
+        <article class="comment">
+          <header><span class="avatar">林</span><span class="name">林女士 · 电商设计</span><time datetime="2026-11-21">2026-11-21</time></header>
+          <p>配色和版式参考给得很实在，不是那种看不懂的抽象概念，直接能落到详情页上，改稿效率明显提高。</p>
+        </article>
+        <article class="comment">
+          <header><span class="avatar">周</span><span class="name">周同学 · 在校学生</span><time datetime="2026-11-12">2026-11-12</time></header>
+          <p>资料整理方法那篇对我帮助最大，原来文件夹是可以按检索习惯来设计的，现在找笔记快多了。</p>
+        </article>
+      </div>
+      <div style="margin-top:26px">
+        <button class="btn btn-ghost focusable" id="moreCommentBtn" type="button" style="color:var(--brand-deep);border-color:var(--brand)">展开更多评价</button>
+      </div>
+      <div class="comment-list" id="moreComments" hidden>
+        <article class="comment">
+          <header><span class="avatar">吴</span><span class="name">吴先生 · 内容运营</span><time datetime="2026-11-05">2026-11-05</time></header>
+          <p>导航精选这一块很贴心，按场景分而不是按网站名堆，找入口的时候思路更清楚。</p>
+        </article>
+        <article class="comment">
+          <header><span class="avatar">郑</span><span class="name">郑女士 · 自由设计师</span><time datetime="2026-10-30">2026-10-30</time></header>
+          <p>授权说明写得比较克制，没有夸大，这点让我更放心去用。希望字体索引能继续扩充。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">关于我们</span>
+        <h2 id="aboutTitle">5858资源站 想做的事情很简单</h2>
+        <p>把分散在各处的可用资源整理成一份清晰、可检索、可信任的清单。我们不追求条目数量上的堆叠，更在意每一条资源是否真的能被用起来。资源站的价值不在收藏夹有多长，而在你需要的时候能不能快速找到它，并且打开就能用。</p>
+        <p>基于这个判断，5858资源站在收录时会优先考虑三件事：分类是否清晰、说明是否准确、链接是否稳定。未来我们会继续完善分类体系与校验流程，也欢迎你通过投稿入口补充你发现的好资源，让这份清单慢慢变得更完整。</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>5858资源站</h3>
+        <p style="font-size:.9rem;margin:0 0 10px">面向站长与创作者的综合资源导航平台，聚合素材下载、网盘资源、站长工具与设计灵感。</p>
+        <p style="font-size:.85rem;margin:0">更新时间：2026 年 12 月 3 日</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#library">资源库</a></li>
+          <li><a href="#nav">导航精选</a></li>
+          <li><a href="#tools">站长工具</a></li>
+          <li><a href="#guide">使用指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>资源分类</h3>
+        <ul>
+          <li><a href="#library">设计素材</a></li>
+          <li><a href="#library">页面模板</a></li>
+          <li><a href="#library">学习资料</a></li>
+          <li><a href="#library">网盘资源</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与反馈</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#voice">用户口碑</a></li>
+          <li><a href="#top" id="reportLink">举报反馈</a></li>
+          <li><a href="#top" id="submitLink">投稿入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 5858资源站 · 内容仅作信息整理与导航参考</span>
+      <span>使用资源时请遵守原作者授权说明</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText">反馈已收到，感谢你的帮助。</p>
+    <div class="modal-actions">
+      <button class="mini-btn" id="modalClose" type="button">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '× 收起' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 模态框 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    mask.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')) closeModal();
+  });
+
+  /* 点赞 + 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var active = btn.getAttribute('aria-pressed') === 'true';
+      if(active){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('active');
+        num.textContent = base;
+        btn.innerHTML = '♡ 喜欢 <span class="num">' + base + '</span>';
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('active');
+        btn.innerHTML = '♥ 已喜欢 <span class="num">' + (base + 1) + '</span>';
+        showToast('已标记喜欢，感谢你的反馈');
+      }
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.getAttribute('aria-pressed') === 'true';
+      if(active){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('active');
+        btn.textContent = '☆ 收藏';
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('active');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏清单');
+      }
+    });
+  });
+
+  /* 分类筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#resourceGrid .card');
+  var noResult = document.getElementById('noResult');
+  var searchFeedback = document.getElementById('searchFeedback');
+  var searchInput = document.getElementById('searchInput');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var catOk = (currentFilter === 'all') || (cat === currentFilter);
+      var kwOk = kw === '' || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+    if(kw === '' && currentFilter === 'all'){
+      searchFeedback.textContent = '';
+    }else{
+      var parts = [];
+      if(currentFilter !== 'all') parts.push('分类「' + currentFilter + '」');
+      if(kw !== '') parts.push('关键词「' + searchInput.value.trim() + '」');
+      searchFeedback.textContent = '当前筛选：' + parts.join('，') + '，共 ' + visible + ' 条结果。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    if((searchInput.value || '').trim() === ''){
+      showToast('请输入要搜索的关键词');
+      applyFilter();
+      return;
+    }
+    applyFilter();
+    document.getElementById('library').scrollIntoView({behavior:'smooth'});
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); document.getElementById('searchBtn').click(); }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制到剪贴板'); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    }else{
+      fallback();
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: window.location.href})
+        .then(function(){ showToast('已唤起系统分享'); })
+        .catch(function(){ showToast('已取消分享'); });
+    }else{
+      showToast('请复制页面链接后分享给同事');
+    }
+  });
+
+  /* 评论展开 */
+  var moreComments = document.getElementById('moreComments');
+  var moreCommentBtn = document.getElementById('moreCommentBtn');
+  moreCommentBtn.addEventListener('click', function(){
+    var hidden = moreComments.hasAttribute('hidden');
+    if(hidden){
+      moreComments.removeAttribute('hidden');
+      moreCommentBtn.textContent = '收起更多评价';
+    }else{
+      moreComments.setAttribute('hidden','');
+      moreCommentBtn.textContent = '展开更多评价';
+    }
+  });
+
+  /* 投稿 / 举报 / 反馈 */
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('投稿入口', '请将资源名称、分类与说明整理成一段文字，通过页脚的联系方式发送。我们会在核实后纳入收录计划。');
+  });
+  document.getElementById('submitLink').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('投稿入口', '请将资源名称、分类与说明整理成一段文字，通过页脚的联系方式发送。我们会在核实后纳入收录计划。');
+  });
+  document.getElementById('reportLink').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('举报反馈', '如发现失效链接或授权信息有误，请说明具体资源名称与问题类型。核实后我们会及时更新或下架。');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
